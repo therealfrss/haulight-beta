@@ -4,7 +4,7 @@ RPG mod for Euro Truck Simulator 2 and American Truck Simulator: driver needs, a
 
 ![MTT - More than trucking](banner.jpg)
 
-**Download:** [Releases](https://github.com/therealfrss/haulight-beta/releases/latest) · **Bugs and ideas:** [Discord](https://discord.gg/NBhBRC592)
+**Download:** [Releases](https://github.com/therealfrss/haulight-beta/releases/latest) · **Bugs and ideas:** [Discord](https://discord.gg/JJXbtgGnde)
 
 ```
 MTT - MORE THAN TRUCKING 0.2.1 BETA
@@ -48,7 +48,7 @@ KNOWN ISSUES
 FOUND A PROBLEM
 1. Close the game.
 2. Double-click Send-Logs.bat. It puts MTT-logs-<date>.zip on your Desktop.
-3. Send the zip to the #bug-uri channel on Discord: https://discord.gg/NBhBRC592 with two lines: what you did and what happened.
+3. Send the zip to the #bug-uri channel on Discord: https://discord.gg/JJXbtgGnde with two lines: what you did and what happened.
 ```
 
 ## Română
@@ -95,5 +95,5 @@ PROBLEME CUNOSCUTE
 AI GĂSIT O PROBLEMĂ
 1. Închide jocul.
 2. Dublu clic pe Send-Logs.bat. Pune pe Desktop un fișier MTT-logs-<data>.zip.
-3. Trimite zip-ul la canalul #bug-uri de pe Discord: https://discord.gg/NBhBRC592, cu două rânduri: ce ai făcut și ce s-a întâmplat.
+3. Trimite zip-ul la canalul #bug-uri de pe Discord: https://discord.gg/JJXbtgGnde, cu două rânduri: ce ai făcut și ce s-a întâmplat.
 ```
