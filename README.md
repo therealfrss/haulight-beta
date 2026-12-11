@@ -4,7 +4,7 @@ RPG mod for Euro Truck Simulator 2 and American Truck Simulator: driver needs, a
 
 ![MTT - More than trucking](banner.jpg)
 
-**Download:** [Releases](https://github.com/therealfrss/haulight-beta/releases/latest) · **Bugs and ideas:** [Discord](https://discord.gg/JJXbtgGnde)
+**Download:** [Releases](https://github.com/therealfrss/haulight-beta/releases) · **Bugs and ideas:** [Discord](https://discord.gg/JJXbtgGnde)
 
 ```
 MTT - MORE THAN TRUCKING 0.2.1 BETA
